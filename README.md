@@ -1,23 +1,34 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F97316&center=true&vCenter=true&width=435&lines=Hey,+I'm+Jloor!+👋)](https://github.com/JloorDev)
+# Hey, I'm Jloor 👋
 
-**Programming student from Ecuador 🇪🇨**<br>
-Focused on game development and Friday Night Funkin' modding.
+<code>Programmer. Game Dev. FNF Modder.</code>
 
-[Projects](#projects) · [Skills](#skills) · [Contact](#contact)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@JloorDev)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/GamerJloor)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/VseWbHCgRJ)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/jloordev)
+
+<img src="https://raw.githubusercontent.com/JloorDev/JloorDev/main/portrait_jloor.png" alt="Illustration of a developer coding at a desk in a room full of game collectibles" width="100%" />
 
 </div>
 
-<br>
+## 🧑‍💻 About Me
 
-## About
+```haxe
+class AboutMe {
+    final name = "Jloor";
+    final country = "Ecuador";
+    final role = "Programming student";
 
-I build games and FNF mods, and I'm always looking for the next thing to learn. Right now I'm working with **Haxe**, **Python**, **Godot** and **Unity**.
+    var building = ["games", "Friday Night Funkin' mods"];
+    var workingWith = ["Haxe", "Python", "Godot", "Unity"];
 
-I'm part of **[CalciumCat Team](https://calciumcat-team.itch.io/)**, where we publish our games and mods on itch.io.
+    // Always looking for the next thing to learn
+}
+```
 
-## Skills
+## ⚙️ Tech I Use
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -25,33 +36,4 @@ I'm part of **[CalciumCat Team](https://calciumcat-team.itch.io/)**, where we pu
   </a>
 </p>
 
-## Projects
-
-<p align="center">
-  <a href="https://github.com/InfiniteE-Team/Infinite-Engine">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=InfiniteE-Team&repo=Infinite-Engine&hide_border=true&bg_color=0d1117&title_color=F97316&text_color=c9d1d9&icon_color=F97316" alt="Infinite Engine" />
-  </a>
-  <a href="https://github.com/JloorDev/yanmac-launcher">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JloorDev&repo=yanmac-launcher&hide_border=true&bg_color=0d1117&title_color=F97316&text_color=c9d1d9&icon_color=F97316" alt="yanmac-launcher" />
-  </a>
-</p>
-
-## Languages
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JloorDev&layout=compact&hide_border=true&bg_color=0d1117&title_color=F97316&text_color=c9d1d9" alt="Top languages" />
-</p>
-
-## Contact
-
-👤 **Personal:** [X](https://twitter.com/GamerJloor) · [YouTube](https://www.youtube.com/@JloorDev) · [Discord](https://discord.gg/VseWbHCgRJ)
-
-🐱 **CalciumCat Team:** [itch.io](https://calciumcat-team.itch.io/) · [X](https://x.com/CalciumcatTeam) · [YouTube](https://www.youtube.com/@CalciumCatTeam)
-
-<br>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/JloorDev/JloorDev/main/meme-cat.gif" alt="Meme Cat GIF" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=A78BFA&height=100&section=footer" alt="" width="100%" />
